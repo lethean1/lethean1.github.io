@@ -17,13 +17,14 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-Hi, I am a Year 4 CS Ph.D. candidate at Beihang University, supervised by [Prof. Hailong Yang](https://thomas-yang.github.io/) and work as a member of [Hipo Group](https://github.com/buaa-hipo). I received my bachelor's degree of computer science and engineering at Beihang University in 2022. 
+Hi, I am a Year 5 CS Ph.D. candidate at Beihang University, supervised by [Prof. Hailong Yang](https://thomas-yang.github.io/) and work as a member of [Hipo Group](https://github.com/buaa-hipo). I received my bachelor's degree of computer science and engineering at Beihang University in 2022. 
 
 My research interests include machine learning system optimizations and high performance computing. Specifically, I focus on accelerating deep learning model training and inference, as well as leveraging AI techniques to optimize traditional HPC workloads, such as stencil computations. I am looking forward to collaborations and research internship opportunities. If you are interested in my work, please feel free to reach out.
 
 
 
 # 🔥 News
+- *2026.11*: &nbsp;🎉🎉 RLHFerrari is accepted to TPDS. 
 - *2026.07*: &nbsp;🎉🎉 Grape is accepted to SC‘26. 
 - *2025.11*: &nbsp;🎉🎉 ElasGNN is accepted to PPoPP‘26. 
 - *2025.10*: &nbsp;🎉🎉 The xLLM inference engine, to which I contributed, has released 
@@ -34,7 +35,12 @@ its technical report.
  - *2024.03*: &nbsp;🎉🎉 AtRec is accepted to TPDS.
 
 # 📝 Publications 
-Efficient Serving for Agentic LLM Workflows via Micro-Task-Level Parallelism.
+Optimizing RLHF Training Through Adaptive Speculative Decoding and Sample Reallocation.
+**Siqi Wang**, Hailong Yang, Junjie zhu, Xuezhu Wang, Yufan Xu, Depei Qian.
+TPDS (CCF A)
+
+
+[Efficient Serving for Agentic LLM Workflows via Micro-Task-Level Parallelism.](https://www.computer.org/csdl/proceedings-article/sc/2026/478900b071/2lkuAa9SEMw)
 **Siqi Wang**, Xuezhu Wang, Hongliang Cao, Ruihao Gong, Qingxiao Sun, Yufan Xu, Huaitao Zhang, Wei Li, Hailong Yang, et al.
 SC 2026 (CCF A)
 
@@ -78,11 +84,12 @@ TC 2024 (CCF A)
 
 
 # 💻 Industry Experience
-- *2025 - present*, xLLM Large Language Model Inference Engine — JD.com.
+- *2025 - 2026.7*, xLLM Large Language Model Inference Engine — JD.com.
 - *2025* Agentic Workflow Optimization — SenseTime.
 - *2024 - 2025*, Adaptive Speculative Decoding for LLM Inference — SenseTime.
 - *2023 - 2024*, Recommendation Model Training Acceleration — Alibaba.
 
 # 🎖 Honors and Awards
 - Global runner-up, Intel "Innovation Master Cup" Global AI Geek Challenge — DeepRec CTR Model Performance Optimization.
+- 2026 National Graduate Scholarship
 - 2026 Huawei Scholarship.

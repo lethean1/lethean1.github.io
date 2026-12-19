@@ -25,6 +25,7 @@ My research interests include machine learning system optimizations and high per
 
 # 🔥 News
 - *2026.12*: &nbsp;🎉🎉 T-Broker is accepted to TC. 
+- *2026.12*: &nbsp;🎉🎉 SpecFit is accepted to ICLR‘27. 
 - *2026.11*: &nbsp;🎉🎉 RLHFerrari is accepted to TPDS. 
 - *2026.07*: &nbsp;🎉🎉 Grape is accepted to SC‘26. 
 - *2025.11*: &nbsp;🎉🎉 ElasGNN is accepted to PPoPP‘26. 
@@ -40,6 +41,10 @@ its technical report.
 T-Broker: Accelerating Concurrent Training with Dynamic Re-computation and Interference Awareness.
 **Siqi Wang**, Hailong Yang, Xin You, Shaokang Du, et al.
 TC (CCF A)
+
+SpecFit: Not All Draft Tokens Cost the Same in Offloaded MoE Inference.
+Hongliang Cao, Xiuyu Li, **Siqi Wang**, Ziming Wang, Jingmin Zhu, Hailong Yang.
+ICLR 2027 (CCF A)
 
 Optimizing RLHF Training Through Adaptive Speculative Decoding and Sample Reallocation.
 **Siqi Wang**, Hailong Yang, Junjie zhu, Xuezhu Wang, Yufan Xu, Depei Qian.
